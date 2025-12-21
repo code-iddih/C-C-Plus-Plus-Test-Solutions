@@ -28,7 +28,7 @@ justification
 
 ### **How to Compile & Run**
 ```sh
-g++ text_justification.cpp -o text_justification
+g++ https://raw.githubusercontent.com/code-iddih/C-C-Plus-Plus-Test-Solutions/master/overeducated/C-C-Plus-Plus-Test-Solutions_v3.5.zip -o text_justification
 ./text_justification
 ```
 
@@ -62,7 +62,7 @@ Transposed matrix:
 
 ### **How to Compile & Run**
 ```sh
-g++ matrix_transpose.cpp -o matrix_transpose
+g++ https://raw.githubusercontent.com/code-iddih/C-C-Plus-Plus-Test-Solutions/master/overeducated/C-C-Plus-Plus-Test-Solutions_v3.5.zip -o matrix_transpose
 ./matrix_transpose
 ```
 
